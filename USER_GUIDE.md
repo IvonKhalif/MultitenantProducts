@@ -291,7 +291,7 @@ If you encounter bugs:
 1. Note the exact steps to reproduce
 2. Check the status bar for error messages
 3. Try restarting the app
-4. Contact: michael.holtrack@gmail.com (for review)
+4. Contact: ivon.khalif17@gmail.com (for review)
 
 ---
 
